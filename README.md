@@ -1,3 +1,5 @@
+> **Stan 06.12.2026:** to repozytorium nie jest już rozwijane (od lipca 2026). Aktualne reguły agentów prowadzi zespół BrothersDEV w osobnym repozytorium (`rules/`); poniższy opis dokumentuje dawny układ WARPEngine i może odbiegać od obecnego środowiska.
+
 # agent-rules — WARPEngine
 
 Global agent development principles and reusable skills for all projects by Piotr Maziarz (vyzygota).
